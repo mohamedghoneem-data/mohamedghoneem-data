@@ -16,7 +16,7 @@ I turn raw data into something a business can act on: clean the data with writte
 
 ### Projects
 
-**[Customer Churn](https://github.com/mohamedghoneem-data/data-analysis-portfolio/tree/main/projects/customer-churn)** — end-to-end analysis of the public IBM Telco churn dataset (7,043 customers): cleaning with documented rules, a SQL star schema, logistic regression and random forest with honest hold-out metrics, churn drivers as odds ratios, out-of-fold risk scores, and a Power BI build guide. 26.54% churn; two-year contracts churn at 2.83% against 42.71% for month-to-month.
+**[Customer Churn](https://github.com/mohamedghoneem-data/data-analysis-portfolio/tree/main/projects/customer-churn)**: an end-to-end analysis I worked through on the public IBM Telco churn dataset (7,043 customers). The SQL star schema and queries run in the repo, and the Python model runs and produces its own outputs: logistic regression and random forest with honest hold-out metrics, churn drivers as odds ratios, out-of-fold risk scores. The Power BI layer is a build guide (DAX measures and a layout mockup), not a finished report; there is no .pbix. 26.54% churn; two-year contracts churn at 2.83% against 42.71% for month-to-month.
 
 **Pizza Sales** — a Power BI dashboard on about 21,350 orders and about $817K of sales, by trend, category and size.
 
